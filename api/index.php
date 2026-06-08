@@ -364,7 +364,7 @@ $skills = [
             <button class="btn-primary" onclick="revealProjects()" id="btn-view">View my projects</button>
         </div>
         <div class="hero-image">
-            <img src="../public/profile.jpeg" alt="Maroua Kana">
+            <img src="/IMG-20260608-WA0020.jpg" alt="Maroua Kana">
         </div>
     </section>
 
@@ -426,10 +426,10 @@ $skills = [
     <section class="contact" id="contact">
         <h3 class="section-title" id="contact-title">CONTACT ME</h3>
         <div class="social-icons">
-            <a href="#" aria-label="WhatsApp"><img src="../public/black whatsapp.png" alt="WA"></a>
-            <a href="#" aria-label="LinkedIn"><img src="../public/télécharger (1).webp" alt="LinkedIn"></a>
-            <a href="#" aria-label="GitHub"><img src="../public/télécharger.webp" alt="GitHub"></a>
-            <a href="#" aria-label="Email"><img src="../public/télécharger (2).webp" alt="Email"></a>
+            <a href="#" aria-label="WhatsApp"><img src="/black whatsapp.png" alt="WA"></a>
+            <a href="#" aria-label="LinkedIn"><img src="/télécharger (1).webp" alt="LinkedIn"></a>
+            <a href="#" aria-label="GitHub"><img src="/télécharger.webp" alt="GitHub"></a>
+            <a href="#" aria-label="Email"><img src="/télécharger (2).webp" alt="Email"></a>
         </div>
     </section>
 
